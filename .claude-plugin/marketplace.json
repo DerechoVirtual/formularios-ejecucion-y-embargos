@@ -5,15 +5,15 @@
     "url": "https://jurisprudenciator.lexiaipro.org"
   },
   "metadata": {
-    "description": "Ejecución de sentencias y embargos · España (193 formularios). Para ejecutar lo ganado: demanda ejecutiva (título judicial, no judicial, laudo, acuerdo de mediación), ejecución provisional, embargo y mejora de embargo, averiguación patrimonial, subasta, lanzamiento, ejecución hipotecaria, tercerías, oposición del ejecutado y liquidación de intereses y costas. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-    "version": "1.1.0"
+    "description": "Ejecución de sentencias y embargos — Demandas y solicitudes I · España (29 formularios). Para ejecutar lo ganado: demanda ejecutiva (título judicial, no judicial, laudo, acuerdo de mediación), ejecución provisional, embargo y mejora de embargo, averiguación patrimonial, subasta, lanzamiento, ejecución hipotecaria, tercerías, oposición del ejecutado y liquidación de intereses y costas. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "formularios-ejecucion-y-embargos",
       "source": "./",
-      "description": "Ejecución de sentencias y embargos · España (193 formularios). Para ejecutar lo ganado: demanda ejecutiva (título judicial, no judicial, laudo, acuerdo de mediación), ejecución provisional, embargo y mejora de embargo, averiguación patrimonial, subasta, lanzamiento, ejecución hipotecaria, tercerías, oposición del ejecutado y liquidación de intereses y costas. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
-      "version": "1.1.0",
+      "description": "Ejecución de sentencias y embargos — Demandas y solicitudes I · España (29 formularios). Para ejecutar lo ganado: demanda ejecutiva (título judicial, no judicial, laudo, acuerdo de mediación), ejecución provisional, embargo y mejora de embargo, averiguación patrimonial, subasta, lanzamiento, ejecución hipotecaria, tercerías, oposición del ejecutado y liquidación de intereses y costas. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "2.0.0",
       "category": "legal",
       "keywords": [
         "jurisprudenciator",
